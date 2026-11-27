@@ -1,0 +1,8 @@
+{
+  "name": "panta-mitra-round2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voice-first crop damage reporting prototype for Indian farmers",
+  "scripts": { "start": "node server.js", "test": "node test/extract.test.js" },
+  "engines": { "node": ">=20" }
+}

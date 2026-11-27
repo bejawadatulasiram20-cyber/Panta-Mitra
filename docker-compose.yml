@@ -1,0 +1,13 @@
+services:
+  panta-mitra:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      DATA_DIR: /app/data
+    volumes:
+      - panta_data:/app/data
+    restart: unless-stopped
+volumes:
+  panta_data:
